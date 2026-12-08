@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="timer_name">Timer</string>
+    <string name="timer_duration">Countdown duration</string>
+    <string name="timer_remaining">Time remaining</string>
+    <string name="timer_paused">Countdown paused</string>
+    <string name="timer_finished">Time’s up, Abe.</string>
+    <string name="timer_dismiss">Dismiss</string>
+    <string name="timer_change">Choose base</string>
+    <string name="timer_base_prompt">10 in base…</string>
+    <string name="timer_base">Base</string>
+    <string name="timer_unit">Time unit</string>
+    <string name="timer_save">Set duration</string>
+    <string name="timer_invalid_base">Choose a base of at least 2 that gives whole seconds, up to 99:59:59.</string>
+    <string name="timer_add_ten">+10 seconds</string>
+    <string name="timer_exact_access">Enable precise countdown alerts</string>
+    <string name="timer_notifications">Enable timer notifications</string>
+    <string name="stopwatch_name">Stopwatch</string>
+    <string name="stopwatch_elapsed">Elapsed time</string>
+    <string name="stopwatch_lap">Lap</string>
+    <string name="stopwatch_laps">Laps</string>
+    <string name="stopwatch_lap_accessible">Lap %1$d, split %2$s, total %3$s</string>
+    <string name="stopwatch_lap_row">%1$d    %2$s    %3$s</string>
+    <string name="time_start">Start</string>
+    <string name="time_pause">Pause</string>
+    <string name="time_resume">Resume</string>
+    <string name="time_reset">Reset</string>
+    <string name="time_literal">Literal value</string>
+    <string name="time_base_line">Base %1$s · %2$s</string>
+    <string name="time_seconds">seconds</string>
+    <string name="time_minutes">minutes</string>
+    <string name="time_hours">hours</string>
+    <string name="time_centiseconds">centiseconds</string>
+    <string-array name="timer_units">
+        <item>@string/time_seconds</item>
+        <item>@string/time_minutes</item>
+        <item>@string/time_hours</item>
+        <item>@string/time_centiseconds</item>
+    </string-array>
+</resources>

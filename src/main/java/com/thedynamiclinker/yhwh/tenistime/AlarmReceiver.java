@@ -14,8 +14,12 @@ public final class AlarmReceiver extends BroadcastReceiver {
 
     @Override
     public void onReceive(Context context, Intent intent) {
-        AlarmClock alarmClock = new AlarmClock(context);
         String action = intent.getAction();
+        if (YhwhMessages.ACTION_DELIVER.equals(action)) {
+            YhwhMessages.deliver(context, intent);
+            return;
+        }
+        AlarmClock alarmClock = new AlarmClock(context);
         if (ACTION_FIRE.equals(action)) {
             long when = intent.getLongExtra(EXTRA_WHEN, 0);
             AlarmClock.Alarm alarm = alarmClock.due(when);

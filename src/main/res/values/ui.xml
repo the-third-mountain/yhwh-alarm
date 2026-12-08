@@ -16,18 +16,23 @@
 
     <string name="app_name">YHWH Alarm</string>
     <string name="brand">TEN IS TIME</string>
-    <string name="title_shaddai">TIT</string>
-    <string name="title_shi">十是時</string>
-    <string name="mode_shaddai">שדי mode</string>
-    <string name="mode_shi">שי mode</string>
-    <string name="title_pronunciation" tools:ignore="Typos">shi shi shi</string>
-    <string name="title_translation">ten is time</string>
+    <string name="mode_shaddai">שדי</string>
+    <string name="mode_shi">שי</string>
     <string name="premise">What’s 10 in base 10?</string>
     <string name="premise_answer">Anything!</string>
     <string name="languages">WHAT? I speake all the languages Abe and you know I love a good pun babe read the bible!</string>
     <string name="sleepy">Psst. Abe. See the sand in that, that thing, see that sand? That\'s how your seed is gonna be Abe, if you stick with me Abe, I\'m gonna accomplish great things Abe, and you\'re gonna be part of em, and then we\'re gonna run around having adventures forever and ever a hund--- hundred times YHWH and Abe. A hundred seasons YHWH and (falls asleep).</string>
     <string name="base_one">That makes no sense abe, 1 isn\'t 10 in base 1 it\'s just 1.</string>
     <string name="settings">Settings</string>
+    <string name="clock_menu">Clock menu</string>
+    <string name="appearance">Appearance</string>
+    <string name="ember_appearance">שדי · Ember</string>
+    <string name="cloud_appearance">שי · Cloud</string>
+    <string name="about_ten">About Ten Is Time</string>
+    <string name="title_shi" translatable="false">十是時</string>
+    <string name="about_hourglass">Candlelit hourglass</string>
+    <string name="yhwh_message_settings">YHWH messages</string>
+    <string name="yhwh_message_settings_hint">Manage sleep talk and reminders in Android.</string>
     <string name="elarm">Elarm</string>
     <string name="elarm_hint">The Sound of Sheer Silence</string>
     <string name="elarm_active">Alarms are silent.</string>
@@ -44,8 +49,6 @@
     <string name="advanced">Advanced</string>
     <string name="advanced_hint">YHWH’s arithmetic</string>
     <string name="back">Back</string>
-    <string name="background_setting">Hourglass backdrop</string>
-    <string name="background_setting_hint">YHWH talks in his sleep sometimes.</string>
     <string name="notification_setting">Alarm notifications</string>
     <string name="notification_setting_hint">Manage alarm alerts and actions in Android.</string>
     <string name="lock_screen_setting">Show alarms on the lock screen</string>
@@ -57,7 +60,6 @@
     <string name="add_alarm">Add alarm</string>
     <string name="add_alarm_button">＋ Add alarm</string>
     <string name="empty">No alarms yet</string>
-    <string name="empty_hint">Choose an hour base and a minute base.</string>
     <string name="daily_time">%1$s · Every day</string>
     <string name="alarm_switch">Alarm at %1$s</string>
     <string name="edit_time">Edit alarm at %1$s</string>

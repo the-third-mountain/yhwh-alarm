@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yhwh_messages_channel">YHWH messages</string>
+    <string name="yhwh_messages_channel_description">Quiet nighttime mumbles and reminders at ten</string>
+    <string name="yhwh_messages_sender">YHWH</string>
+    <string name="yhwh_seed_reminder">Abe. It\'s ten. Time to spread that seed.</string>
+    <string-array name="yhwh_sleep_talk">
+        <item>Mmph. Abe… spread that seed. I’ll count the stars in the morning…</item>
+        <item>All that sand, Abe… all that seed… keep spreading it. Zzz…</item>
+        <item>Spread that seed, Abe… all the way to the edge of the land… mmph…</item>
+        <item>How many stars? Don’t count ’em, Abe… just spread that seed…</item>
+    </string-array>
+</resources>

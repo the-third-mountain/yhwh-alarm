@@ -226,6 +226,10 @@ public final class AlarmClock {
         schedule(alarms(), store.edit(), true);
     }
 
+    void rescheduleMessages() {
+        YhwhMessages.refresh(context, alarms(), isElarm());
+    }
+
     void systemTimeChanged() {
         schedule(alarms(), store.edit(), false);
     }
@@ -314,6 +318,7 @@ public final class AlarmClock {
             }
         }
         editor.putLong(SCHEDULED_AT, next).apply();
+        YhwhMessages.refresh(context, alarms, isElarm());
         return next != 0;
     }
 

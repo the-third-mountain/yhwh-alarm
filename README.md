@@ -8,6 +8,16 @@ Tap an alarm to edit or delete it, or use its switch to turn it on or off.
 An alarm for a local time skipped by daylight saving returns the next day.
 When the clock repeats an hour, the alarm uses the first occurrence.
 
+Open the clock menu for **World clock**, **Stopwatch**, **Timer**, and Settings.
+
+**World clock** shows an offline world map and city times. Each `10` uses
+its own base for that hour or minute, with literal 0 and 1 where a valid base
+cannot express the value as ten. The ordinary local time is on each city card.
+
+**Stopwatch** tracks elapsed time and laps. **Timer** counts down from a
+duration chosen as ten in a base. Both keep an ordinary time readout beneath
+the changing base. Timer completion uses its own Android notification.
+
 Turn on **Settings → Elarm** for the sound of sheer silence. Confirm the
 warning to silence the app and suspend alarm delivery. Turn Elarm back off to
 resume your enabled alarms.
@@ -24,6 +34,15 @@ Alarm audio stops after five minutes if nobody dismisses it.
 After Android force-stops the app, open it again to restore scheduling.
 See [Android's exact alarm documentation](https://developer.android.com/develop/background-work/services/alarms).
 
+Under **Settings → Appearance**, **שדי · Ember** is the default and **שי · Cloud**
+is the cooler palette. The alarm list keeps normal times alongside their bases.
+
+With notifications allowed, YHWH sometimes mumbles about seed before the next
+enabled alarm, during local nighttime. With every alarm off, he sends “Abe.
+It’s ten. Time to spread that seed.” around 10 a.m. and 10 p.m. Elarm also
+silences these messages. **Settings → YHWH messages** opens their Android
+notification channel. Android can defer delivery while the phone is idle.
+
 ## Build and install
 
 Run `make build` with JDK 21 and Android SDK platform 36. On NixOS,
@@ -39,11 +58,3 @@ Cloudflare account first. The target uses the surrounding Root Enterprise
 checkout or fetches it into `src/root-enterprise`. Set `APK_PUBLISHER_SOURCE`
 to use another checkout. Publish with the same Android debug signing key so
 existing dogfood installs can update in place.
-
-## Hourglass
-
-The [hourglass backdrop](src/main/res/drawable-nodpi/hourglass.webp) was
-generated with the built-in ImageGen tool and exported as WebP. The final prompt
-reframed the generated portrait for the clock's banner.
-
-> Reframe this photograph as a landscape 3:2 backdrop for a phone alarm clock’s banner. Keep the quiet dark charcoal room, glass outline, pale amber falling sand, restrained realistic night photography and exact single antique bronze hourglass. Position the whole hourglass in the right third, with its center around 74% from the left and 56% from the top, taking about 65% of total image height. The left 55% should stay nearly black and empty for readable app text. Keep space above the hourglass. Dark edge falloff, dark shadows, softly lit glass and sand. No lettering, numerals, symbols, people, UI, borders, or other objects.

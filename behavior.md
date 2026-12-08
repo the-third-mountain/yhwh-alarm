@@ -6,7 +6,7 @@
 - People can add, edit, enable, disable, and delete multiple alarms. Outside Elarm, enabled alarms ring daily in local time, including with the display off or the app closed, and are restored after a reboot or clock change. A ringing alarm has an explicit dismiss control.
 - **Mo Sleep** in Settings chooses a snooze duration and defaults to 10 minutes. Use **Mo Sleep** from the ringing screen or the Android notification to stop the sound and schedule one more ring after that interval. The daily alarm keeps its time. Choosing **Off** removes the snooze action and clears pending snoozes.
 - **Correct YHWH's math** sits under Settings → Advanced. It promises times like 1:00 and 5:01. Activating it disables any enabled alarms, keeps them available to re-enable, and posts YHWH's indignant notification when Android allows notifications. The base choices still omit 1.
-- The default dark backdrop shows a faded antique hourglass. Occasionally YHWH's sleepy promise fades in over the sand. Settings can turn the backdrop and sleepy interruptions off together.
+- The default שדי appearance uses candlelit ember tones. Select שי in Settings for cloud-blue. Background YHWH messages use their own Android notification channel.
 
 > WHAT? I speake all the languages Abe and you know I love a good pun babe read the bible!
 

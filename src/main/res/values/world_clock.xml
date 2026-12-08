@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="world_map_hint">Tap a city or choose one below. Map data from Natural Earth.</string>
+    <string name="world_base_hint">Each 10 uses its own base. Zero and one are shown directly.</string>
+    <string name="world_cities">Cities</string>
+    <string name="world_your_time">Your time</string>
+    <string name="world_notation_description">Hour %1$s. Minute %2$s.</string>
+    <string name="world_base_field">10 in base %1$d</string>
+    <string name="world_time_detail">%1$s · %2$s · %3$s</string>
+    <string name="world_city_description">%1$s, %2$s, %3$s</string>
+</resources>
