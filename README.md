@@ -33,6 +33,13 @@ Use `make install` to install the APK to `~/.local/share` and add the
 APK on an adb-connected Android 8.0 or newer device. Use `make uninstall`
 to remove the host command and its APK.
 
+Run `make apk-publish` (or `make publish-apk`) to build and publish the debug
+APK to the YHWH Android download page. Authenticate Wrangler to the site's
+Cloudflare account first. The target uses the surrounding Root Enterprise
+checkout or fetches it into `src/root-enterprise`. Set `APK_PUBLISHER_SOURCE`
+to use another checkout. Publish with the same Android debug signing key so
+existing dogfood installs can update in place.
+
 ## Hourglass
 
 The [hourglass backdrop](src/main/res/drawable-nodpi/hourglass.webp) was
